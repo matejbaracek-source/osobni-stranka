@@ -1,13 +1,14 @@
 :root {
   color-scheme: light dark;
   --page: #f7f9fa;
-  --surface: #ffffff;
+  --surface: rgb(255 255 255 / 88%);
   --text: #172a36;
   --muted: #354b59;
   --link: #004263;
   --line: #718692;
   --focus: #a23c00;
-  --header: #e4f0f5;
+  --header: rgb(228 240 245 / 90%);
+  --page-glow: rgb(0 91 131 / 10%);
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 100%;
   line-height: 1.6;
@@ -29,7 +30,8 @@ html {
 body {
   margin: 0;
   color: var(--text);
-  background: var(--page);
+  background-color: var(--page);
+  background-image: radial-gradient(ellipse at top, var(--page-glow), transparent 68%);
   overflow-wrap: anywhere;
 }
 
@@ -69,6 +71,7 @@ a:focus-visible,
   padding: 2rem 1rem 1.25rem;
   background: var(--header);
   border-block-end: 0.15rem solid var(--line);
+  backdrop-filter: blur(0.75rem);
 }
 
 .site-header h1,
@@ -144,6 +147,7 @@ p:last-child {
   background: var(--surface);
   border: 0.08rem solid var(--line);
   border-radius: 0.5rem;
+  backdrop-filter: blur(0.75rem);
 }
 
 .profile-photo {
@@ -276,13 +280,14 @@ footer {
   :root {
     color-scheme: dark;
     --page: #111a20;
-    --surface: #1b2a33;
+    --surface: rgb(27 42 51 / 92%);
     --text: #f2f6f8;
     --muted: #c3d0d7;
     --link: #a8e1ff;
     --line: #718692;
     --focus: #ffd166;
-    --header: #1b303c;
+    --header: rgb(27 48 60 / 92%);
+    --page-glow: rgb(142 214 245 / 10%);
   }
 
   .skip-link {
@@ -353,11 +358,27 @@ footer {
 }
 
 @media (prefers-reduced-transparency: reduce) {
+  :root {
+    --surface: #ffffff;
+    --header: #e4f0f5;
+  }
+
+  body {
+    background-image: none;
+  }
+
   .card,
   .site-header,
   .skip-link {
     opacity: 1;
     backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) and (prefers-color-scheme: dark) {
+  :root {
+    --surface: #1b2a33;
+    --header: #1b303c;
   }
 }
 
