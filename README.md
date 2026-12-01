@@ -1,0 +1,7 @@
+# Osobní stránka Matěje Baráčka
+
+## Media rules
+
+| Pravidlo | Co se mění a proč |
+| --- | --- |
+| Šířka okna | Rozvržení se skládá od jednoho sloupce do tří a navigace se při nedostatku místa zalomí, aby obsah zůstal čitelný bez vodorovného posouvání. |
