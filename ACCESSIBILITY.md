@@ -15,7 +15,11 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| Barva odkazů `#0c81bb` měla na světlém pozadí kontrast 4,08:1, méně než požadovaných 4,5:1. | Kontrola kontrastu | `48eac19eed5076aec0623e4f5fa85e7f349830c2` | 1.4.3 |
+| Profilový obrázek neměl rozměry `width` a `height`; doplnil jsem nativní rozměry 986 × 1361 px. | Lighthouse, diagnostika CLS | `4ac8bf3975c2338a1b77547dd0dbfb22bde0927c` | — (diagnostika Lighthouse, mimo WCAG) |
+| Obrázek cyklistiky neměl rozměry `width` a `height`; doplnil jsem 3024 × 4032 px. | Lighthouse, diagnostika CLS | `6950ecb1deaca91aeeab70af528a721fea8a872d` | — (diagnostika Lighthouse, mimo WCAG) |
+| Obrázek tělocviku neměl rozměry `width` a `height`; doplnil jsem 3024 × 4032 px. | Lighthouse, diagnostika CLS | `ffad82ce0eb8428e18c2f1dec9b44e96ca6b65c1` | — (diagnostika Lighthouse, mimo WCAG) |
+| Obrázek Simona neměl rozměry `width` a `height`; doplnil jsem 3024 × 4032 px. | Lighthouse, diagnostika CLS | `7467923e2281838c9d50a7004a233bb31938ae12` | — (diagnostika Lighthouse, mimo WCAG) |
 
 ## Test media rules
 
