@@ -400,12 +400,13 @@ footer {
   th,
   td,
   .site-header {
-    border-color: CanvasText;
+    border: 1px solid CanvasText;
   }
 
-  a:focus-visible,
+  :focus-visible,
   *:target {
-    outline-color: Highlight;
+    outline: 0.2rem solid Highlight !important;
+    outline-offset: 0.2rem;
   }
 
   thead th {
