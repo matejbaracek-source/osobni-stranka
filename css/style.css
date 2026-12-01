@@ -267,6 +267,7 @@ footer {
 
 @media (prefers-color-scheme: dark) {
   :root {
+    color-scheme: dark;
     --page: #111a20;
     --surface: #1b2a33;
     --text: #f2f6f8;
