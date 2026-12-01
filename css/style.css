@@ -37,6 +37,7 @@ a {
   color: var(--link);
   text-decoration-thickness: 0.1em;
   text-underline-offset: 0.18em;
+  transition: color 160ms ease, text-decoration-thickness 160ms ease;
 }
 
 a:hover {
@@ -161,6 +162,12 @@ p:last-child {
 .project-grid .card {
   padding: 0;
   overflow: hidden;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.project-grid .card:hover {
+  transform: translateY(-0.15rem);
+  box-shadow: 0 0.4rem 1rem rgb(23 42 54 / 16%);
 }
 
 .project-grid img {
@@ -338,6 +345,10 @@ footer {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .project-grid .card:hover {
+    transform: none !important;
   }
 }
 
