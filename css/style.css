@@ -72,7 +72,11 @@ a:focus-visible,
 
 .site-header h1,
 .site-header p,
-.site-header nav,
+.site-header nav {
+  width: min(100%, 68rem);
+  margin-inline: auto;
+}
+
 main,
 footer {
   width: min(100% - 2rem, 68rem);
@@ -251,7 +255,10 @@ footer {
 @media (min-width: 80em) {
   .site-header h1,
   .site-header p,
-  .site-header nav,
+  .site-header nav {
+    width: min(100%, 72rem);
+  }
+
   main,
   footer {
     width: min(100% - 4rem, 72rem);
