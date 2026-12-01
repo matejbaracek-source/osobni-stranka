@@ -5,3 +5,4 @@
 | Pravidlo | Co se mění a proč |
 | --- | --- |
 | Šířka okna | Rozvržení se skládá od jednoho sloupce do tří a navigace se při nedostatku místa zalomí, aby obsah zůstal čitelný bez vodorovného posouvání. |
+| Tmavý režim | Barvy textu, pozadí, odkazů a tabulky přecházejí na tmavé schéma; `color-scheme` přizpůsobí také nativní prvky prohlížeče včetně posuvníků. |
