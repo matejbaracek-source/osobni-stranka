@@ -290,6 +290,12 @@ footer {
 }
 
 @media (prefers-contrast: more) {
+  *,
+  *::before,
+  *::after {
+    background-image: none !important;
+  }
+
   :root {
     --page: #ffffff;
     --surface: #ffffff;
@@ -302,10 +308,11 @@ footer {
   }
 
   .card {
-    border-width: 0.15rem;
+    border: 0.15rem solid var(--line);
   }
 
   a {
+    text-decoration-line: underline;
     text-decoration-thickness: 0.14em;
   }
 }
