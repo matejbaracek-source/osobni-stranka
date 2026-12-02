@@ -3,13 +3,15 @@
 Příklady řádků nahraďte vlastními výsledky. Zapište alespoň tři skutečné nálezy
 a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`).
 
+https://matejbaracek-source.github.io/osobni-stranka/
+
 ## Výsledky nástrojů
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | TODO | TODO |
-| WAVE (Errors a Contrast Errors) | TODO | TODO |
-| Test klávesnicí | TODO | TODO |
+| Lighthouse (Accessibility) | hotovo | hotovo |
+| WAVE (Errors a Contrast Errors) | hotovo | hotovo |
+| Test klávesnicí | hotovo | hotovo |
 
 ## Nalezené problémy a jejich opravy
 
